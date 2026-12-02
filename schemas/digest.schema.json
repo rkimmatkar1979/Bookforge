@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "bookforge/digest.schema.json",
+  "title": "digest.json (one per chapter, max 300 words total)",
+  "type": "object",
+  "required": ["n", "words", "thesis", "takeaway", "terms_introduced", "terms_used", "claims", "opening_sentence", "closing_sentence", "unresolved"],
+  "additionalProperties": false,
+  "properties": {
+    "n": {"type": "integer", "minimum": 1},
+    "words": {"type": "integer", "minimum": 0},
+    "thesis": {"type": "string"},
+    "takeaway": {"type": "string"},
+    "terms_introduced": {"type": "array", "items": {"type": "string"}},
+    "terms_used": {"type": "array", "items": {"type": "string"}},
+    "claims": {"type": "array", "items": {"type": "string"}, "maxItems": 8},
+    "opening_sentence": {"type": "string"},
+    "closing_sentence": {"type": "string"},
+    "unresolved": {"type": "array", "items": {"type": "string"}}
+  }
+}

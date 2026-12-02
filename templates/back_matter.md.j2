@@ -1,0 +1,25 @@
+{# Sections render only when book.yaml supplies their content: an empty section would
+   ship a placeholder, which validate.py blocks. "notes": citations are inline
+   footnotes (citation_policy), so there is no separate endnotes section. #}
+{% if "further-reading" in back and book.further_reading %}
+# Further Reading {.unnumbered #further-reading}
+
+{% for item in book.further_reading %}
+- {{ item }}
+{% endfor %}
+
+{% endif %}
+{% if "about-author" in back and book.about_author %}
+# About the Author {.unnumbered #about-author}
+
+{{ book.about_author }}
+
+{% endif %}
+{% if "also-by" in back and book.also_by %}
+# Also by {{ book.pen_name }} {.unnumbered #also-by}
+
+{% for item in book.also_by %}
+- *{{ item }}*
+{% endfor %}
+
+{% endif %}

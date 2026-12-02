@@ -1,0 +1,59 @@
+{# Rendered by assemble.py with trim_blocks: a newline right after a tag is eaten, so
+   block tags sit on their own lines and blank lines are written explicitly. #}
+---
+title: "{{ book.title | yamlstr }}"
+{% if book.subtitle %}
+subtitle: "{{ book.subtitle | yamlstr }}"
+{% endif %}
+author: "{{ book.pen_name | yamlstr }}"
+lang: {{ book.lang or "en" }}
+rights: "Copyright {{ year }} {{ book.pen_name | yamlstr }}. All rights reserved."
+---
+
+{% if "half-title" in front %}
+```{=typst}
+#bf-half-title()
+```
+
+{% endif %}
+{% if "title" in front %}
+```{=typst}
+#bf-title-page()
+```
+
+{% endif %}
+{% if "copyright" in front %}
+# Copyright {.unnumbered .unlisted #copyright}
+
+*{{ book.title }}*{% if book.subtitle %}: {{ book.subtitle }}{% endif %}
+
+
+Copyright © {{ year }} {{ book.pen_name }}. All rights reserved.
+
+No part of this book may be reproduced in any form without written permission from the author, except for brief quotations in reviews.
+
+This book is for general information. It is not professional advice for your specific situation.
+
+{% if book.publisher %}
+Published by {{ book.publisher }}.
+
+{% endif %}
+Version {{ version }}.
+
+{% endif %}
+{% if "dedication" in front and book.dedication %}
+# Dedication {.unnumbered .unlisted #dedication}
+
+{{ book.dedication }}
+
+{% endif %}
+{% if "toc" in front %}
+```{=typst}
+#bf-toc()
+```
+
+{% endif %}
+```{=typst}
+#bf-start-body()
+#set page(numbering: "1")
+```

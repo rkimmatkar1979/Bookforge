@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "bookforge/patches.schema.json",
+  "title": "07_qa/patches.json (fact-auditor output)",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["file", "find", "replace", "reason"],
+    "additionalProperties": false,
+    "properties": {
+      "file": {"type": ["string", "integer"], "description": "chapter number, or path relative to the book folder inside 04_edited/"},
+      "find": {"type": "string", "minLength": 3},
+      "replace": {"type": "string"},
+      "reason": {"type": "string", "minLength": 3},
+      "claim_id": {"type": "string"}
+    }
+  }
+}

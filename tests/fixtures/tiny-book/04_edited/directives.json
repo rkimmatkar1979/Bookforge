@@ -1,0 +1,4 @@
+[
+  {"chapter": 3, "kind": "redundancy", "instruction": "Chapter 3's 'Checking the page' section restates Chapter 1's memory argument; keep it to the single cross-reference link to Chapter 1 and one sentence.", "severity": "low"},
+  {"chapter": 1, "kind": "transition", "instruction": "End Chapter 1 with an explicit hand-off naming the weekly page that Chapter 2 introduces.", "severity": "low"}
+]

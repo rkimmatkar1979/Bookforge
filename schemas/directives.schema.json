@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "bookforge/directives.schema.json",
+  "title": "04_edited/directives.json (structural-editor output)",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "chapter",
+      "kind",
+      "instruction",
+      "severity"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "chapter": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "kind": {
+        "enum": [
+          "redundancy",
+          "unpaid-promise",
+          "underweight",
+          "overweight",
+          "transition",
+          "terminology",
+          "ordering"
+        ]
+      },
+      "instruction": {
+        "type": "string",
+        "minLength": 20
+      },
+      "severity": {
+        "enum": [
+          "low",
+          "medium",
+          "high"
+        ]
+      }
+    }
+  }
+}

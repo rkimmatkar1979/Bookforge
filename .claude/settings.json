@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python scripts/*)",
+      "Bash(python -c *)",
+      "Bash(python -m pytest*)",
+      "Bash(cat > books/*)",
+      "Bash(ls books*)",
+      "Read(books/**)",
+      "Read(templates/**)",
+      "Read(schemas/**)",
+      "Write(books/**)",
+      "WebFetch",
+      "WebSearch"
+    ],
+    "deny": [
+      "Write(books/*/state.json)",
+      "Write(books/*/07_qa/validation.json)"
+    ]
+  }
+}

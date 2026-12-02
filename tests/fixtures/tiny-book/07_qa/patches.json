@@ -1,0 +1,3 @@
+[
+  {"file": 1, "find": "Researchers who study recall have long noted that people overrate how well they will remember routine events.", "replace": "Studies of memory suggest that people often overrate how well they will remember routine events.", "reason": "needs-hedge: source is a secondary summary, not a primary study"}
+]

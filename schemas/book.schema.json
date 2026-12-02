@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "bookforge/book.schema.json",
+  "title": "book.yaml",
+  "type": "object",
+  "required": [
+    "slug",
+    "title",
+    "audience",
+    "promise",
+    "voice",
+    "chapters",
+    "words_total",
+    "trim",
+    "tier",
+    "pen_name"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "audience": {
+      "type": "string",
+      "minLength": 1
+    },
+    "promise": {
+      "type": "string",
+      "minLength": 1
+    },
+    "voice": {
+      "type": "string",
+      "minLength": 1
+    },
+    "chapters": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 60
+    },
+    "words_total": {
+      "type": "integer",
+      "minimum": 500
+    },
+    "trim": {
+      "enum": [
+        "screen",
+        "6x9",
+        "7x10"
+      ]
+    },
+    "tier": {
+      "enum": [
+        "standard",
+        "premium"
+      ]
+    },
+    "forbidden_claims": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "citation_policy": {
+      "enum": [
+        "inline-footnotes",
+        "none"
+      ]
+    },
+    "pen_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "lang": {
+      "type": "string",
+      "default": "en"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+$"
+    },
+    "copyright_year": {
+      "type": "integer"
+    },
+    "publisher": {
+      "type": "string"
+    },
+    "dedication": {
+      "type": "string"
+    },
+    "about_author": {
+      "type": "string"
+    },
+    "also_by": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "further_reading": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

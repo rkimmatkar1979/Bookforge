@@ -1,0 +1,19 @@
+slug: tiny-book
+title: "The Garden Notebook"
+subtitle: "A small system for remembering what grew"
+audience: "Home gardeners in their first five seasons"
+promise: "Reader leaves with a weekly notebook routine they can keep through a busy summer"
+voice: "Plain, practical, warm. Second person. No hype."
+chapters: 3
+words_total: 2100
+trim: screen
+tier: standard
+forbidden_claims:
+  - medical outcomes
+  - guaranteed yields
+citation_policy: inline-footnotes
+pen_name: "R. Fixture"
+about_author: "R. Fixture is a placeholder author used to test the BookForge pipeline."
+further_reading:
+  - "Your own notebooks from previous seasons"
+version: "1.0"

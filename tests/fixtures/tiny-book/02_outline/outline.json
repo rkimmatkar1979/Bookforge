@@ -1,0 +1,93 @@
+{
+  "promise_parts": [
+    {
+      "id": "p1",
+      "text": "a weekly notebook routine for the garden"
+    },
+    {
+      "id": "p2",
+      "text": "a routine they can keep through a busy summer"
+    }
+  ],
+  "chapters": [
+    {
+      "n": 1,
+      "slug": "why-gardens-forget",
+      "title": "Why Gardens Forget",
+      "thesis": "Memory loses the routine facts that decide next season, so a plain written record beats recall.",
+      "takeaway": "Reader can state the three questions every notebook entry must answer.",
+      "words_target": 700,
+      "sources": [
+        "00_input/notes.md#p1-2"
+      ],
+      "exhibits": [],
+      "must_not_repeat": [
+        2
+      ],
+      "pays_off_promise": false,
+      "serves": [
+        "p1"
+      ]
+    },
+    {
+      "n": 2,
+      "slug": "the-weekly-page",
+      "title": "The Weekly Page",
+      "thesis": "A fixed weekly spread with named beds and numbers makes entries fast and comparable.",
+      "takeaway": "Reader sets up a weekly spread and a bed map and writes the first entry.",
+      "words_target": 700,
+      "sources": [
+        "00_input/notes.md#p3"
+      ],
+      "exhibits": [
+        {
+          "id": "fig-01",
+          "kind": "diagram",
+          "desc": "A sample weekly spread: actions on the left page, observations on the right."
+        }
+      ],
+      "must_not_repeat": [
+        1
+      ],
+      "pays_off_promise": true,
+      "serves": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "n": 3,
+      "slug": "reading-last-year",
+      "title": "Reading Last Year",
+      "thesis": "Records pay off only when read back at review, planning and sowing time.",
+      "takeaway": "Reader runs an end-of-season review and checks last year's page before each sowing.",
+      "words_target": 700,
+      "sources": [
+        "00_input/notes.md#p4"
+      ],
+      "exhibits": [],
+      "must_not_repeat": [
+        1,
+        2
+      ],
+      "pays_off_promise": true,
+      "serves": [
+        "p1",
+        "p2"
+      ]
+    }
+  ],
+  "arc": "Chapter 1 names the problem (memory drops routine facts). Chapter 2 gives the tool (the weekly spread). Chapter 3 closes the loop by reading the record back at the moments decisions are made.",
+  "front_matter": [
+    "half-title",
+    "title",
+    "copyright",
+    "toc"
+  ],
+  "back_matter": [
+    "notes",
+    "further-reading",
+    "about-author",
+    "also-by"
+  ]
+}

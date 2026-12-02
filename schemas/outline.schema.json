@@ -1,0 +1,168 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "bookforge/outline.schema.json",
+  "title": "outline.json",
+  "type": "object",
+  "required": [
+    "promise_parts",
+    "chapters",
+    "arc",
+    "front_matter",
+    "back_matter"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "promise_parts": {
+      "type": "array",
+      "minItems": 1,
+      "description": "book.yaml's promise broken into the concrete things the reader must get; every part must be served by at least one chapter",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "text"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^p[0-9]+$"
+          },
+          "text": {
+            "type": "string",
+            "minLength": 3
+          }
+        }
+      }
+    },
+    "chapters": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "n",
+          "slug",
+          "title",
+          "thesis",
+          "takeaway",
+          "words_target",
+          "sources",
+          "exhibits",
+          "must_not_repeat",
+          "pays_off_promise",
+          "serves"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "n": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "slug": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "thesis": {
+            "type": "string",
+            "minLength": 1
+          },
+          "takeaway": {
+            "type": "string",
+            "minLength": 1
+          },
+          "words_target": {
+            "type": "integer",
+            "minimum": 100
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "exhibits": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "kind",
+                "desc"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^fig-[0-9]{2}$"
+                },
+                "kind": {
+                  "enum": [
+                    "diagram",
+                    "chart",
+                    "table",
+                    "illustration",
+                    "checklist"
+                  ]
+                },
+                "desc": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          },
+          "must_not_repeat": {
+            "type": "array",
+            "items": {
+              "type": "integer"
+            }
+          },
+          "pays_off_promise": {
+            "type": "boolean"
+          },
+          "serves": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "pattern": "^p[0-9]+$"
+            },
+            "description": "promise_parts ids this chapter's takeaway delivers or sets up"
+          }
+        }
+      }
+    },
+    "arc": {
+      "type": "string",
+      "minLength": 1
+    },
+    "front_matter": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "half-title",
+          "title",
+          "copyright",
+          "dedication",
+          "toc"
+        ]
+      }
+    },
+    "back_matter": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "notes",
+          "further-reading",
+          "about-author",
+          "also-by"
+        ]
+      }
+    }
+  }
+}

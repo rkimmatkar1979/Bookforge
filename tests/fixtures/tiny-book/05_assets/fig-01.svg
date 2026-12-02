@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340" role="img" aria-label="Sample weekly spread">
+  <title>Sample weekly spread: actions left, observations right</title>
+  <rect x="10" y="10" width="285" height="320" fill="#fffdf6" stroke="#333" stroke-width="2"/>
+  <rect x="305" y="10" width="285" height="320" fill="#fffdf6" stroke="#333" stroke-width="2"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" fill="#222">
+    <text x="30" y="45" font-size="18" font-weight="bold">Week 18 - Actions</text>
+    <text x="325" y="45" font-size="18" font-weight="bold">Observations</text>
+    <g font-size="14">
+      <text x="30" y="90">May 3  bed B  sowed beans</text>
+      <text x="30" y="125">May 4  bed C  thinned carrots</text>
+      <text x="30" y="160">May 6  bed D  mulched</text>
+      <text x="325" y="90">Low 4 C on May 4</text>
+      <text x="325" y="125">Slugs on lettuce, bed D</text>
+      <text x="325" y="160">Carrots: 38 kept of 60</text>
+    </g>
+  </g>
+  <line x1="30" y1="60" x2="275" y2="60" stroke="#999"/>
+  <line x1="325" y1="60" x2="570" y2="60" stroke="#999"/>
+</svg>

@@ -1,0 +1,22 @@
+# BookForge job config. This is the only file you must write.
+# Validated against schemas/book.schema.json before the pipeline starts.
+slug: my-book
+title: "The Quiet System"
+subtitle: "Building habits that survive a bad week"
+audience: "Knowledge workers who have tried and abandoned habit apps"
+promise: "Reader leaves with one personal system they can run on their worst day"
+voice: "Direct, warm, concrete. First person sparingly. No hustle language."
+chapters: 12
+words_total: 40000
+trim: screen            # screen | 6x9 | 7x10
+tier: standard          # standard | premium (premium adds bonuses)
+forbidden_claims:       # topics the book must never assert
+  - medical outcomes
+  - income guarantees
+citation_policy: inline-footnotes
+pen_name: "A. Rao"
+# Optional back-matter fields (sections are omitted when absent):
+# about_author: "A. Rao writes about ..."
+# also_by: ["Another Title"]
+# further_reading: ["Author, Title (Year)"]
+# version: "1.0"

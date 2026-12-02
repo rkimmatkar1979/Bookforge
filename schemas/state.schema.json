@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "bookforge/state.schema.json",
+  "title": "state.json",
+  "type": "object",
+  "required": ["slug", "stages", "gates", "repair_attempts"],
+  "additionalProperties": false,
+  "properties": {
+    "slug": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"},
+    "stages": {
+      "type": "object",
+      "propertyNames": {"pattern": "^[0-9]{2}_[a-z_]+$"},
+      "additionalProperties": {
+        "type": "object",
+        "required": ["status"],
+        "additionalProperties": false,
+        "properties": {
+          "status": {"enum": ["pending", "running", "partial", "done", "failed", "blocked"]},
+          "at": {"type": "string"},
+          "tokens": {"type": "integer", "minimum": 0},
+          "tokens_estimated": {"type": "boolean"},
+          "done": {"type": "array", "items": {"type": ["integer", "string"]}},
+          "pending": {"type": "array", "items": {"type": ["integer", "string"]}},
+          "note": {"type": "string"},
+          "gate": {"type": "string"}
+        }
+      }
+    },
+    "gates": {
+      "type": "object",
+      "additionalProperties": {"type": "boolean"}
+    },
+    "repair_attempts": {
+      "type": "object",
+      "additionalProperties": {"type": "integer", "minimum": 0}
+    }
+  }
+}

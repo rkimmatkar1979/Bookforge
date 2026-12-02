@@ -1,0 +1,19 @@
+/* BookForge EPUB stylesheet (passed to pandoc --css). Reader settings override most of this. */
+body { font-family: Georgia, "Times New Roman", serif; line-height: 1.5; margin: 0 4%; }
+h1 { font-weight: normal; font-size: 1.7em; margin: 2.5em 0 1.2em; page-break-before: always; }
+h2 { font-size: 1.2em; margin: 1.6em 0 0.5em; }
+h3 { font-size: 1em; font-style: italic; margin: 1.2em 0 0.4em; }
+p { margin: 0; text-indent: 1.2em; }
+h1 + p, h2 + p, h3 + p, blockquote + p, figure + p, hr + p { text-indent: 0; }
+blockquote { margin: 1em 0; padding-left: 1em; border-left: 2px solid #999; font-style: italic; }
+blockquote p { text-indent: 0; }
+figure { margin: 1.4em 0; text-align: center; page-break-inside: avoid; }
+figure img { max-width: 100%; height: auto; }
+figcaption { font-size: 0.85em; margin-top: 0.4em; }
+hr { border: none; text-align: center; margin: 1.4em 0; }
+hr::after { content: "* * *"; }
+a { color: #1f4e8c; text-decoration: none; }
+section.footnotes, aside.footnotes { font-size: 0.85em; }
+section.footnotes p, aside.footnotes p { text-indent: 0; }
+ul, ol { margin: 0.6em 0 0.6em 1.4em; }
+nav#toc ol { list-style: none; }
